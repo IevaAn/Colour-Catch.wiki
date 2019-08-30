@@ -9,3 +9,4 @@ Colour Catch: immediate next tasks
 7. Amend the website content: need some input from a copywriter? (shall I post on BG?)
 8. Create an example database of home decor photos / or liaise with a local shop(s) to put up their stock.
 9. Find out if there are any local shops that would like to be on a trial version.
+10. Add pitch-deck and any other download-able literature to the website.
